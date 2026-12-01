@@ -100,7 +100,7 @@ describe('resultados por cuenta', () => {
     expect(results.all(userId)).toHaveLength(2);
     await r.user.click(screen.getByRole('link', { name: /mi diagnóstico/i }));
     expect(await screen.findByText('Realista - Gerencial', { exact: false })).toBeInTheDocument();
-  });
+  }, 30_000); // responde los 45 ítems por la interfaz: con el DOM actual pasa de los 5 s por defecto
 
   it('otra cuenta nunca ve los resultados de la primera', async () => {
     const auth = new FakeAuthService({ signedInAs: 'luis@unisabana.edu.co', accounts: [{ email: EMAIL }] });
