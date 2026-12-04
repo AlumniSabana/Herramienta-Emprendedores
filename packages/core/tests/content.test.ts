@@ -72,8 +72,10 @@ describe('contenido', () => {
     expect(new Set(ids).size).toBe(ids.length);
   });
 
-  it('landing: 4 viñetas, 3 pasos y ningún texto vacío', () => {
-    expect(landing.tool.bullets).toHaveLength(4);
+  it('landing: 2 herramientas con 4 viñetas y su ruta, 3 pasos y ningún texto vacío', () => {
+    expect(landing.tools).toHaveLength(2);
+    expect(landing.tools.map((t) => t.href)).toEqual(['/diagnostico', '/emprendimiento']);
+    for (const t of landing.tools) expect(t.bullets).toHaveLength(4);
     expect(landing.steps).toHaveLength(3);
     const texts = JSON.stringify(landing).match(/"[^"]*"/g)!.map((x) => x.slice(1, -1).trim());
     expect(texts.every((x) => x.length > 0)).toBe(true);

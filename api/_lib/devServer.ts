@@ -1,11 +1,18 @@
-// Servidor solo para desarrollo local: sirve el mismo handler que la Vercel Function.
+// Servidor solo para desarrollo local: sirve los mismos handlers que las Vercel Functions.
 import { createServer } from 'node:http';
-import handler from '../submissions';
+import submissions from '../submissions';
+import ventureSubmissions from '../venture-submissions';
 
 const PORT = Number(process.env.API_PORT ?? 3001);
 
+const ROUTES: Record<string, typeof submissions> = {
+  '/api/submissions': submissions,
+  '/api/venture-submissions': ventureSubmissions,
+};
+
 createServer(async (req, res) => {
-  if (!req.url?.startsWith('/api/submissions')) {
+  const handler = ROUTES[(req.url ?? '').split('?')[0]!];
+  if (!handler) {
     res.statusCode = 404;
     res.end();
     return;

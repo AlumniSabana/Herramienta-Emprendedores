@@ -25,6 +25,16 @@ export function InfoPage() {
           </a>
         </div>
       </Card>
+
+      <Card>
+        <Eyebrow>OTRA HERRAMIENTA</Eyebrow>
+        <h2 className="display mt-2 text-3xl">Diagnóstico de emprendimiento</h2>
+        <p className="mt-4 leading-relaxed text-muted">
+          Evalúa 15 dimensiones de desarrollo empresarial e innovación de tu emprendimiento (124 afirmaciones) y muestra en
+          qué etapa está cada una —preincubación, incubación o aceleración— con un plan de acción sugerido para cada
+          dimensión. Elaboración propia del CEIS (Centro de Emprendimiento e Innovación Sabana), versión de junio de 2019.
+        </p>
+      </Card>
     </div>
   );
 }

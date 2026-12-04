@@ -13,7 +13,7 @@ function Check() {
 
 export function LandingPage() {
   const { session } = useAuth();
-  const { hero, tool, steps, privacy } = landing;
+  const { hero, tools, steps, privacy } = landing;
 
   return (
     <div className="space-y-10">
@@ -39,33 +39,41 @@ export function LandingPage() {
         </div>
       </section>
 
-      <Card>
-        <section aria-labelledby="tool-title">
-          <div className="flex items-center gap-4">
-            <span className="inline-flex size-12 items-center justify-center rounded-xl bg-navy text-white" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round">
-                <path d="M12 3l8 6-3 11H7L4 9z" />
-              </svg>
-            </span>
-            <Eyebrow>{tool.eyebrow}</Eyebrow>
-          </div>
-          <h2 id="tool-title" className="display mt-4 text-3xl">
-            {tool.title}
-          </h2>
-          <p className="mt-3 max-w-3xl leading-relaxed text-muted">{tool.description}</p>
-          <ul className="mt-5 grid gap-x-8 gap-y-2 sm:grid-cols-2">
-            {tool.bullets.map((b) => (
-              <li key={b} className="flex gap-2 text-sm">
-                <Check />
-                {b}
-              </li>
-            ))}
-          </ul>
-          <Link to="/diagnostico" className={buttonClass('primary', 'mt-6 h-12 px-7 text-base')}>
-            {tool.cta} →
-          </Link>
-        </section>
-      </Card>
+      {tools.map((tool, i) => (
+        <Card key={tool.href}>
+          <section aria-labelledby={`tool-title-${i}`}>
+            <div className="flex items-center gap-4">
+              <span className="inline-flex size-12 items-center justify-center rounded-xl bg-navy text-white" aria-hidden="true">
+                {i === 0 ? (
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round">
+                    <path d="M12 3l8 6-3 11H7L4 9z" />
+                  </svg>
+                ) : (
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M4 20V10M10 20V4M16 20v-8M22 20H2" />
+                  </svg>
+                )}
+              </span>
+              <Eyebrow>{tool.eyebrow}</Eyebrow>
+            </div>
+            <h2 id={`tool-title-${i}`} className="display mt-4 text-3xl">
+              {tool.title}
+            </h2>
+            <p className="mt-3 max-w-3xl leading-relaxed text-muted">{tool.description}</p>
+            <ul className="mt-5 grid gap-x-8 gap-y-2 sm:grid-cols-2">
+              {tool.bullets.map((b) => (
+                <li key={b} className="flex gap-2 text-sm">
+                  <Check />
+                  {b}
+                </li>
+              ))}
+            </ul>
+            <Link to={tool.href} className={buttonClass('primary', 'mt-6 h-12 px-7 text-base')}>
+              {tool.cta} →
+            </Link>
+          </section>
+        </Card>
+      ))}
 
       <section aria-labelledby="steps-title">
         <Eyebrow>CÓMO FUNCIONA</Eyebrow>

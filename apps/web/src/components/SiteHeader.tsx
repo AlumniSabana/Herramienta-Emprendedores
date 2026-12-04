@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useNavigate } from 'react-router';
 import { useAuth } from '../auth/AuthContext';
 import { useDiagnostic } from '../state/DiagnosticContext';
+import { useVenture } from '../state/VentureContext';
 import { buttonClass } from './ui';
 
 const navLinkClass = ({ isActive }: { isActive: boolean }) =>
@@ -14,6 +15,7 @@ const navLinkClass = ({ isActive }: { isActive: boolean }) =>
 export function SiteHeader() {
   const { session, profile, signOut } = useAuth();
   const { clearAll } = useDiagnostic();
+  const { clearAll: clearVenture } = useVenture();
   const navigate = useNavigate();
   const [open, setOpen] = useState(false);
   const asideRef = useRef<HTMLElement>(null);
@@ -38,6 +40,7 @@ export function SiteHeader() {
     closeMenu();
     await signOut();
     clearAll();
+    clearVenture();
     navigate('/');
   }
 
@@ -164,6 +167,17 @@ export function SiteHeader() {
                     <path d="M9 12h6M9 16h4" />
                   </svg>
                   Test Diagnóstico
+                </NavLink>
+              </li>
+              <li>
+                <NavLink to="/emprendimiento" onClick={closeMenu} className={navLinkClass}>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="M4 20V10" />
+                    <path d="M10 20V4" />
+                    <path d="M16 20v-8" />
+                    <path d="M22 20H2" />
+                  </svg>
+                  Diagnóstico de emprendimiento
                 </NavLink>
               </li>
               {session && (

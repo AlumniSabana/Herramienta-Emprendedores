@@ -17,10 +17,24 @@ describe('LandingPage', () => {
     expect(main).toHaveTextContent(/potenciar/i);
   });
 
-  it('muestra la tarjeta con 4 viñetas, 3 pasos y el bloque de privacidad', async () => {
+  it('presenta también el diagnóstico de emprendimiento con sus 15 dimensiones y sus etapas', async () => {
     await renderApp('/', { signedInAs: null });
-    const tool = screen.getByRole('region', { name: landing.tool.title });
-    expect(within(tool).getAllByRole('listitem')).toHaveLength(4);
+    const tool = screen.getByRole('region', { name: 'Diagnóstico de emprendimiento' });
+    expect(tool).toHaveTextContent(/15 dimensiones/i);
+    expect(tool).toHaveTextContent(/124 afirmaciones/i);
+    expect(tool).toHaveTextContent(/preincubación/i);
+    expect(tool).toHaveTextContent(/plan de acción/i);
+    expect(within(tool).getByRole('link', { name: /Evaluar mi emprendimiento/ })).toHaveAttribute('href', '/emprendimiento');
+    expect(screen.getByRole('main')).toHaveTextContent(/perfil emprendedor/i);
+  });
+
+  it('muestra una tarjeta por herramienta con 4 viñetas, 3 pasos y el bloque de privacidad', async () => {
+    await renderApp('/', { signedInAs: null });
+    for (const t of landing.tools) {
+      const tool = screen.getByRole('region', { name: t.title });
+      expect(within(tool).getAllByRole('listitem')).toHaveLength(4);
+      expect(within(tool).getByRole('link', { name: new RegExp(t.cta) })).toHaveAttribute('href', t.href);
+    }
     const steps = screen.getByRole('region', { name: /cómo funciona/i });
     expect(within(steps).getAllByRole('listitem')).toHaveLength(3);
     expect(screen.getByRole('heading', { name: landing.privacy.title })).toBeInTheDocument();

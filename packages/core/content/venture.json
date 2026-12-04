@@ -1,0 +1,908 @@
+{
+  "intro": "Estimado Emprendedor, este cuestionario le ayudará a conocer el grado de desarrollo de las dimensiones de desarrollo empresarial e innovación de su emprendimiento, donde conocerá sus fortalezas y sus oportunidades de mejora para potenciar su emprendimiento. Por favor lea cuidadosamente cada una de las siguiente frases y califiquela de acuerdo a la descripción mas acertada, asi: Uno (1) desconozco la afirmación y/o no la he aplicado en el desarrollo de mi emprendimiento; Dos (2) conozco la afirmación y/o he pensando y discutido con mi equipo sobre esa afirmación, pero no lo he ejecutado ni documentado ; (3) conozco la afirmación y la he pensado y discutido; además de ello he documentado parcialmente los hallazgos Cuatro (4) conozco a la perfección la afirmación, la he discutido, la he implementado y la tengo totalmente documentada y validada con expertos y grupos de interés de mi emprendimiento. Por favor responda de manera honesta, puesto que con base en su respuesta conoceremos la fase de cada una de las dimensiones de su emprendimiento y el plan de acción a seguir en el proceso de incubación.",
+  "scaleLabels": [
+    "Desconocimiento",
+    "Conocimiento básico",
+    "Conocimiento intermedio",
+    "Experto"
+  ],
+  "stages": [
+    {
+      "id": "preincubacion",
+      "name": "Preincubación",
+      "definition": "Cuando la dimensión es desconocida o parcialmente desconocida por el equipo emprendedor; con lo cual requiere aprender, documentar, validar e implementar dicha dimensión."
+    },
+    {
+      "id": "incubacion",
+      "name": "Incubación",
+      "definition": "Cuando es conocida por el equipo emprendedor, sin embargo hace falta ponerla en marcha y documentarla claramente dentro del desarrollo empresarial del emprendimiento."
+    },
+    {
+      "id": "aceleracion",
+      "name": "Aceleración",
+      "definition": "Cuando la dimensión es totalmente reconocida, documentada y aplicada por el emprendimiento; el paso a seguir requerido es escalar, mejorar y/o estandarizar para llevar el emprendimiento a un siguiente nivel."
+    }
+  ],
+  "dimensions": [
+    {
+      "number": 1,
+      "id": "modelo-de-negocio",
+      "name": "Modelo de negocio",
+      "shortName": "Modelo de negocio",
+      "description": [
+        "Un modelo de negocio es una herramienta previa al plan de negocio que te permitirá definir con claridad qué vas a ofrecer al mercado, cómo lo vas a hacer, a quién se lo vas a vender, cómo se lo vas a vender y de qué forma vas a generar ingresos. Es una herramienta de análisis que te permitirá saber quién eres, cómo lo haces, a qué coste, con qué medios y qué fuentes de ingresos vas a tener. Definir tu modelo de negocio es saber cuál es tu ADN, cómo está hecho, cómo se puede modificar, cómo pulir, cómo cambiar, cómo moldear"
+      ],
+      "items": [
+        {
+          "id": "1.1",
+          "text": "Ha realizado iteraciones y validaciones del modelo de negocio de su emprendimiento con expertos y/o grupos de interés de su emprendimiento"
+        },
+        {
+          "id": "1.2",
+          "text": "Tiene claridad y cuenta de forma documentada y validada la respuesta a la pregunta: ¿Qué problema o necesidad del cliente tratará de atender su emprendimiento?"
+        },
+        {
+          "id": "1.3",
+          "text": "Tiene claridad y cuenta de forma documentada y validada la respuesta a las preguntas: ¿Quiénes son los clientes a los que mi negocio le servirá?, ¿Cuáles son las características importantes de mi cliente?"
+        },
+        {
+          "id": "1.4",
+          "text": "Tiene claridad y cuenta de forma documentada y validada la respuesta a las preguntas: ¿Qué pasos o sistemas se necesita establecer para que el negocio funcione? ¿Cómo se organizará cada parte para una administración eficiente? ¿De qué aspectos del negocio te encargarás? ¿Qué partes del negocio serán administradas o realizadas por otros?"
+        },
+        {
+          "id": "1.5",
+          "text": "Tiene claridad y cuenta de forma documentada y validada la respuesta a la pregunta: ¿Cómo generará el emprendimiento los ingresos?"
+        },
+        {
+          "id": "1.6",
+          "text": "Tiene claridad y cuenta de forma documentada y validada con algún experto la definición de la cantidad de dinero que necesita para lanzar y/u operar el negocio y cuánto capital de trabajo necesita para mantenerlo en operación."
+        }
+      ],
+      "plan": {
+        "preincubacion": [
+          "Entrenamiento virtual y presencial en formulación del modelo de negocio",
+          "Etapa de construcción de una solución viable de Mercado",
+          "Iteración de modelo de negocio con expertos y grupos de interés del emprendimiento"
+        ],
+        "incubacion": [
+          "Validación del modelo de negocio con expertos y grupos de interés"
+        ],
+        "aceleracion": [
+          "Nuevas iteraciones de acuerdo a nuevos lanzamientos de productos o servicios del emprendimiento"
+        ]
+      }
+    },
+    {
+      "number": 2,
+      "id": "analisis-macroentorno",
+      "name": "Análisis del macroentorno",
+      "shortName": "Macroentorno",
+      "description": [
+        "El macroentorno de la empresa son los principales factores externos e incontrolables que influyen en la toma de decisiones de la organización, afectando a su desempeño y estrategias. Cuando se genera un analisis del macroentorno desde el emprendimiento, se comprende, vigila, documenta e implementan decisiones basadas en la postura de la empresa frente a los actores y patrones del macroentorno."
+      ],
+      "items": [
+        {
+          "id": "2.1",
+          "text": "Conoce las politicas económicas, sociales y ambientales que impactan su emprendimiento y el mercado objetivo"
+        },
+        {
+          "id": "2.2",
+          "text": "Conoce la tendencia de crecimiento de su mercado objetivo"
+        },
+        {
+          "id": "2.3",
+          "text": "Conoce cuáles son y serán los proyectos económicos, sociales y ambientales que impactan su emprendimiento de acuerdo a la región, ciudad o zona de influencia donde opera y comercializa"
+        },
+        {
+          "id": "2.4",
+          "text": "Conoce cuáles son las prioridades establecidas para los próximos años por los planes nacionales, regionales y municipales donde opera y comercializa"
+        },
+        {
+          "id": "2.5",
+          "text": "Conoce el dinamismo y las tendencias del sector economico en el cual se desempeña su emprendimiento."
+        },
+        {
+          "id": "2.6",
+          "text": "Ha realizado un analísis de las Debilidades, Oportunidades, Fortalezas y Amenazas de su emprendimiento y esto le ha contribuido a la toma de decisiones estratégicas"
+        }
+      ],
+      "plan": {
+        "preincubacion": [
+          "Busqueda, investigación y analisis de factores del macroentorno del emprendimiento (Politico, socieconomico, culrural, ambiental, tecnologico, entre otros) y su impacto y relevancia en el desarrollo del modelo de negocio."
+        ],
+        "incubacion": [
+          "Revisar de forma continua el grado de relevancia e incidencia en el modelo de negocio del emprendimiento. Tomar decisiones con base en ello."
+        ],
+        "aceleracion": [
+          "Generar una estrategía de vigilancia continua para aprovechar las oportunidades y mitigar los riesgos ante los factores del macroentorno que impactan el emprendimiento.",
+          "Mapear actores del ecosistema del emprendimiento (de acuerdo a sector donde opere) y factores del macroentorno relevantes para así generar sinergias y articulación para potenciar el emprendimiento."
+        ]
+      }
+    },
+    {
+      "number": 3,
+      "id": "lean-startup",
+      "name": "Lean Startup: idear, prototipar y validar ágilmente productos/servicios",
+      "shortName": "Lean Startup",
+      "description": [
+        "Lean Startup es una metodología para desarrollar negocios y productos. La metodología apunta a acortar los ciclos de desarrollo de productos adoptando una combinación de experimentación impulsada por hipótesis para medir el progreso, lanzamientos de productos iterativos para ganar valiosa retroalimentación de los clientes y aprendizaje validado para medir cuánto se ha aprendido.",
+        "La hipótesis central de la metodología lean startup es que si las compañías startups invierten su tiempo en productos o servicios de construcción iterativa para satisfacer las necesidades de los primeros clientes, pueden reducir los riesgos de mercado y evitar la necesidad de grandes cantidades de financiación inicial o grandes gastos para lanzar un producto."
+      ],
+      "items": [
+        {
+          "id": "3.1",
+          "text": "Comprende y aplica en su emprendimiento Lean Startup como metodología para reducir el riesgo a la hora de emprender, acortando los ciclos de desarrollo de productos/servicios."
+        },
+        {
+          "id": "3.2",
+          "text": "Conoce e implementa espacios y estrategias para idear nuevas soluciones para el mercado (productos/servicios) o mejora de las mismas basado en metodologías de orientación al cliente."
+        },
+        {
+          "id": "3.3",
+          "text": "A partir de una idea de producto/servicio ha generado un plan de acción para validar de forma ágil y a bajo costo con grupos de interés del emprendimiento (clientes potenciales, expertos, canales de comercialización, entre otros)"
+        },
+        {
+          "id": "3.4",
+          "text": "Ha implementado prototipos de uno o varios de sus productos/servicios y llevado al mercado rápidamente para validar y realimentar su desarrollo de forma incremental, escuchando las necesidades reales del mercado."
+        },
+        {
+          "id": "3.5",
+          "text": "Conoce los pasos y a desarrollado un Producto Mínimo Viable a partir de la validación ágil con grupos de interés de su emprendimiento (clientes potenciales, canale de comercialización, expertos, usuarios, entre otros)"
+        },
+        {
+          "id": "3.6",
+          "text": "Ha implementado herramientas y/o estrategias de validación rápida: Entrevistas, encuestas, observación, grupos focales, entre otros, antes de invertir tiempo y dinero en el lanzamiento de un producto/servicio."
+        }
+      ],
+      "plan": {
+        "preincubacion": [
+          "Entrenamiento presencial y virtual sobre metodología lean Startup para llevar una idea a la acción"
+        ],
+        "incubacion": [
+          "Validar el buen uso de la metodología con expertos.",
+          "Prototipar, idear y validar un PMV (Producto Minimo Viable)"
+        ],
+        "aceleracion": [
+          "Generar nuevos ciclos de Lean Startup para los nuevos desarrollos de producto o servicio del emprendimiento."
+        ]
+      }
+    },
+    {
+      "number": 4,
+      "id": "producto-servicio",
+      "name": "Producto / servicio",
+      "shortName": "Producto / servicio",
+      "description": [
+        "Un producto o servicio es algo que tiene valor para alguien. De esta forma, el emprendimiento desarrollo productos o servicio en el momento en el cual ofrece para la adquisición o consumo: ideas, bienes, servicios, lugares, organizaciones, personalidades, entre otros, que tienen valor, es decir, pueden satisfacer una necesidad o deseo del mercado, llenar un requerimiento o proporcionar un beneficio. Con ello, el producto o servicio para que exista, desde la visión empresarial, debe contar con un mercado que se encuentre dispuesto a adquirir o consumir lo que este ofrece, es decir, estar dispuesto a realizar un intercambio."
+      ],
+      "items": [
+        {
+          "id": "4.1",
+          "text": "El emprendimiento cuenta con más de tres productos/servicios desarrollados y validados técnica y comercialmente en el mercado."
+        },
+        {
+          "id": "4.2",
+          "text": "Tiene definido y documentado las lineas de servicio o producto con respectivas características y atributos"
+        },
+        {
+          "id": "4.3",
+          "text": "Cuenta con un plan de investigación permanente para mejorar los productos, equipos y metodos de producción."
+        },
+        {
+          "id": "4.4",
+          "text": "Cuenta con productos o servicios en etapa de madurez de desarrollo, es decir, con nicho de mercado segmentado, canales de distribución definidos, estrategia de precio competitiva y clientes fidelizados por más de un año en el mercado."
+        }
+      ],
+      "plan": {
+        "preincubacion": [
+          "Con base en el modelo de negocio iterado y validado, así como ciclo de Lean Startup, el emprendedor debe definir y caracterizar el portafolio de productos o servicios de su emprendimiento."
+        ],
+        "incubacion": [
+          "Enforcase en desarrollar la madurez de su portafolio de productos o servicios, es decir pasar de la definición técnica y comercial de los productos y servicios a estadarizarlos y generar estrategias de posicionamiento comercial que generen: canales de distribución definidos, estrategia de precio competitiva y clientes fidelizados por más de un año en el mercado."
+        ],
+        "aceleracion": [
+          "Crear nuevos desarrollos de productos o servicios y/o empaque o valores añadidos de los mismos, de acuerdo a la realimentación continua y las tendencias del mercado."
+        ]
+      }
+    },
+    {
+      "number": 5,
+      "id": "planeacion-estrategica-marketing",
+      "name": "Planeación estratégica del marketing",
+      "shortName": "Marketing estratégico",
+      "description": [
+        "El marketing está compuesto por dos vertientes. Por un lado, tenemos una parte enfocada al medio y largo plazo, como es el marketing estrategico; y por otro lado tenemos una parte estrategica y táctica enfocada al corto plazo y a crear acciones de marketing, que es el marketing operativo. La sociedad en general suele identificar el marketing, únicamente con su parte operativa, ya que es la parte visible del marketing (publicidad, promociones, eventos, etc.) .",
+        "El marketing estrategico es una metodología de análisis y conocimiento del mercado, con el objetivo de detectar oportunidades que ayuden a la empresa a satisfacer las necesidades de los consumidores de una forma más óptima y eficiente, que el resto de competidores. De ésta forma el equipo emprendedor debe enfocar su planeación estratégica del marketing desde una postura de generación de un plan a mediano y largo plazo, y a su vez fijar la operación e implementación, así como la medición de estatregias relacionadas con el posicionamiento, la segmentación, el crecimiento de comunidad/audiencia, la fidelización clientes, entre otras. que abarca la dimesión del marketing en el desarrollo empresarial."
+      ],
+      "items": [
+        {
+          "id": "5.1",
+          "text": "Ha realizado estudios de mercado, muestreos con clientes potenciales u otra investigación para sus productos o servicios y tiene documentados los hallazgos que surgieron de esas investigaciones"
+        },
+        {
+          "id": "5.2",
+          "text": "Ha aplicado encuestas, entrevistas o focus group a los clientes potenciales, para establecer espacios de cocreación y conocer espacios de mejora de acuerdo a las experiencias de los clientes potenciales"
+        },
+        {
+          "id": "5.3",
+          "text": "Tiene definido y documentado el segmento o los segmentos de mercados para su portafolio de productos o servicios"
+        },
+        {
+          "id": "5.4",
+          "text": "Tiene identificado y documentado el tamaño y el potencial de crecimiento de su mercado objetivo"
+        },
+        {
+          "id": "5.5",
+          "text": "Entiende y tiene documentadas las necesidades del mercado a las que sus productos o servicios responder efectivamente"
+        },
+        {
+          "id": "5.6",
+          "text": "Conoce y tiene documentadas las razones por las que sus clientes prefieren sus productos o servicios"
+        },
+        {
+          "id": "5.7",
+          "text": "Conoce cuál es el estilo de vida del cliente y cuáles son los canales que más utiliza para adquirir productos o servicios similares a los que usted comercializa"
+        },
+        {
+          "id": "5.8",
+          "text": "Conoce cuales son los insights que hay por descubrir de sus clientes para determinar los cambios o mejoras que deben hacer a su portafolio de productos o servicios o a la experiencia de la marca"
+        },
+        {
+          "id": "5.9",
+          "text": "Cuenta con una propuesta de valor definida, documentada, clara y que le permita diferenciarse del mercado"
+        },
+        {
+          "id": "5.10",
+          "text": "Identifica, conoce y tiene documentados los hábitos y comportamientos de compra y consumo de sus clientes potenciales"
+        },
+        {
+          "id": "5.11",
+          "text": "Identifica, conoce y tiene documentados los productos o servicios similares que se están ofreciendo en el mercado"
+        },
+        {
+          "id": "5.12",
+          "text": "Conoce y tienen documentado las similitudes y diferencias de sus productos o servicios con respecto a los que se ofrecen en el mercado"
+        },
+        {
+          "id": "5.13",
+          "text": "Ha realizado un benchmarking de los productos, precios, estrategias de comercialización, estrategias de comunicación, posicionamiento y puntos fuertes y débiles de la competencia para poder hacer un mapa de posicionamiento y establecer diferenciales de sus competidores"
+        },
+        {
+          "id": "5.14",
+          "text": "Conoce y tiene documentadas las tendencias más relevantes de su mercado y de alto impacto para su emprendimiento"
+        },
+        {
+          "id": "5.15",
+          "text": "Cuenta con un plan de marketing estratégico que le permita conocer las estrategias y canales adecuados que generan valor a los clientes potenciales y les permite tener alcance y visibilidad en el mercado"
+        },
+        {
+          "id": "5.16",
+          "text": "Tiene un presupuesto establecido para poder ejecutar las estrategias del plan de marketing"
+        },
+        {
+          "id": "5.17",
+          "text": "Tiene establecidos y documentados los indicadores y factores de éxito que permita determinar la efectividad de las estrategias propuestas en el plan de marketing"
+        }
+      ],
+      "plan": {
+        "preincubacion": [
+          "Entrenamiento virtual y presencial en formulación del plan estrategico de marketing.",
+          "Desarrollar estudio de mercado y definición de nicho al cual va dirigido el portafolio de productos y servicios, con base en su modelo de negocio, estructurado y validado, para que de esta forma pueda iniciar la formulación e implementación de primeras acciones del plan de marketing."
+        ],
+        "incubacion": [
+          "Validar con expertos y grupos de interés del emprendimiento el funcionamiento (descripción, actividades e indicadores de medición) de estrategias de marketing.",
+          "Avanzar en la puesta en marcha y ajuste continuo de las estrategias con base en los hallazgos para fortalecer la propuesta de valor"
+        ],
+        "aceleracion": [
+          "Generar seguimiento al equipo o persona encargada del desarrollo e implementación del plan de marketing, enfocado en la generación de demanda y posicionamiento de la marca.",
+          "Buscar alianzas estrategicas para fortalecer el posicionamiento de la marca en la industria donde el emprendimiento proyecta ganar participación en el mercado."
+        ]
+      }
+    },
+    {
+      "number": 6,
+      "id": "modelo-financiero",
+      "name": "Modelo financiero",
+      "shortName": "Modelo financiero",
+      "description": [
+        "La creación de modelos financieros o modelización financiera es el proceso mediante el cual una empresa construye una representación financiera de algunos, o todos los aspectos de su actividad económica. El modelo financiero generalmente se caracteriza por realizar cálculos y hace recomendaciones basadas en esa información. El modelo también puede resumir eventos particulares para el usuario final, como los rendimientos de la gestión de inversiones.",
+        "Es el objetivo del analisis del modelo financiero predecir con precisión los costos, el precio o el rendimiento futuro de las ganancias de una empresa. Un modelo financiero intenta capturar todas las variables de un evento particular. Luego, cuantifica las variables y crea fórmulas alrededor de estas variables. Al final, el modelo financiero proporciona una representación matemática de un evento de negocio particular.",
+        "Los modelos financieros se utilizan por muchas razones diferentes. Las más comunes son la valoración de negocios, preparación de escenarios para la planificación estratégica, cálculos de costo de capital para proyectos de finanzas corporativas, decisiones de presupuesto de capital y asignación de recursos corporativos.",
+        "Los modelos financieros también se utilizan en la creación de proyecciones y tendencias para las previsiones y muchos otros usos relacionados con las comparaciones de la industria, el análisis de la proporción y los estados financieros."
+      ],
+      "items": [
+        {
+          "id": "6.1",
+          "text": "Conoce y tiene documentado los requerimientos de capital de trabajo de acuerdo a su nivel de producción, ventas y ganancias."
+        },
+        {
+          "id": "6.2",
+          "text": "Cuenta con un plan y una política financiera claramente definida y documentada y la aplica completamente en todas las áreas de la misma."
+        },
+        {
+          "id": "6.3",
+          "text": "Existen reportes financieros, que ayudan a la toma de decisiones sobre los costos y gastos de los productos o servicios."
+        },
+        {
+          "id": "6.4",
+          "text": "La estimación del precio de cada producto o servicio del emprendimientmo, esta basado en costos estándar y no existe la subjetividad para la definición de precios."
+        },
+        {
+          "id": "6.5",
+          "text": "Cuenta con un sistema de costeo automatizado que le permita conocer en tiempo real los cambios entre costos estándar y reales de sus productos o servicios."
+        },
+        {
+          "id": "6.6",
+          "text": "Lleva de forma automatizada un control de presupuesto de todos los ingresos, costos y gastos."
+        },
+        {
+          "id": "6.7",
+          "text": "Tiene claridad y se encuentran documentados los costos fijos y variables de sus productos o servicios."
+        },
+        {
+          "id": "6.8",
+          "text": "Conoce y tiene documentado el precio de venta y la utilidad de sus productos o servicios."
+        },
+        {
+          "id": "6.9",
+          "text": "Conoce el precio minimo y el precio máximo de venta de sus productos o servicios para los diferentes canales de distribución."
+        },
+        {
+          "id": "6.10",
+          "text": "Tiene establecidas y documentadas claramente las condiciones de pago de los productos o servicios."
+        },
+        {
+          "id": "6.11",
+          "text": "Ha utilizado criterios, reglas o métodos confiables para fijar los precios de ventas de los productos o servicios."
+        },
+        {
+          "id": "6.12",
+          "text": "Conoce si los beneficios económicos son suficientes o insuficientes para la sostenibilidad del emprendimiento basado en proyecciones financieras minimo a 2 años"
+        },
+        {
+          "id": "6.13",
+          "text": "Tienen claras y documentadas de forma automatizadas las entradas y salidas del emprendimiento por medio de un flujo de caja que soporte la gestón contable de su emprendimiento"
+        },
+        {
+          "id": "6.14",
+          "text": "Tiene definido y documentado el punto de equilibrio de sus productos y servicios."
+        }
+      ],
+      "plan": {
+        "preincubacion": [
+          "Entrenamiento virtual y presencial en modelo financiero, estructura de costos, estados financieros, definición de precios y contabilidad básica de una empresa.",
+          "Definir y documentar la estructura de costos y fijacios de precios bajo una metodología objetiva (basada en la rentabilidad y sostenbilidad del emprendimiento), con ello, y sumado al estudio de mercado, debe generar una proyección base del presupuesto de ventas y gastos del emprendimiento, para conocer su punto de equilibrio y el capital de trabajo requerido para lograr conocer y validar el desarrollo financiero del emprendimiento."
+        ],
+        "incubacion": [
+          "Validar el modelo financiero con experto para así conocer que se este proyectando bajo una metodología objetiva (basada en la rentabilidad y sostenbilidad del emprendimiento).",
+          "Generar un proceso continuo de seguimiento y evaluación de presupuesto de ventas y gastos para comparar lo presupuestado con la realidad financiera del emprendimiento."
+        ],
+        "aceleracion": [
+          "Validar herramientas y plataformas digitales para sistematizar la información financiera del emprendimiento y de esta forma conocer, validar y proyectar el desarrollo y sistematización del control y seguimiento financiero del emprendimiento."
+        ]
+      }
+    },
+    {
+      "number": 7,
+      "id": "marca",
+      "name": "Marca",
+      "shortName": "Marca",
+      "description": [
+        "Una marca puede definirse como una reputación en el mercado que tiene una identidad (el origen de la marca) que se ha traducido en una imagen (la percepción de los clientes) que confiere un valor competitivo en el mercado donde comite el emprendimiento. Una marca es un símbolo complejo, es la suma intangible de los atributos de un producto, su nombre, packaging y precio; su historia, reputación y la manera en que se promueve. Una marca también es definida por la percepción de los consumidores, de las personas que lo usan, consumen o adquieren y sus propias experiencias de interacción con la misma.",
+        "De ésta forma, de la estrategia de marca nace el nombre, término, diseño, símbolo, o cualquier otra característica que identifica los bienes y servicios del emprendimiento y los diferencia formalmente de su competencia."
+      ],
+      "items": [
+        {
+          "id": "7.1",
+          "text": "Su emprendimiento cuenta con una marca, logotipo y manual de marca que le permite identificar claramente sus productos o servicios en el mercado."
+        },
+        {
+          "id": "7.2",
+          "text": "Tiene definidos y documentados los valores que representan la marca de su emprendimiento"
+        },
+        {
+          "id": "7.3",
+          "text": "Conoce y tiene documentados los beneficios emocionales, funcionales y sociales de su marca"
+        },
+        {
+          "id": "7.4",
+          "text": "Tiene definida y documentada la postura de su marca, entendiendo desde la postura del cliente como la marca lo hace sentir, que hace el producto o servicio por el y por qué la marca es relevante para el"
+        },
+        {
+          "id": "7.5",
+          "text": "Identifica, reconoce y tiene documentada el territorio de su marca, entendiendo su postura frente a qué lugar quieren ocupar en el mercado, como quieren competir, con que quieren ser asociados"
+        },
+        {
+          "id": "7.6",
+          "text": "Identifica, reconoce y tiene documentada la identidad de su marca la cual esta compuesta por lo que son, lo que aman, lo que siempre serán, lo que nunca quieren ser y lo que quieren ser."
+        },
+        {
+          "id": "7.7",
+          "text": "Ha validado con expertos y mercado objetivo si la marca transmite lo que se quiere comunicar"
+        }
+      ],
+      "plan": {
+        "preincubacion": [
+          "Diseñar el logo de la marca junto con el manual de imagen que permitan el correcto uso de la marca del emprendimiento.",
+          "Definir y documentar los atributos, beneficios, postura y territorio de la marca con la que desean salir al mercado para que ser reconocidos por su mercado objetivo"
+        ],
+        "incubacion": [
+          "Validar con expertos y mercado objetivo si la marca transmite lo que se quiere comunicar de lo contrario realizar los ajustes pertinentes para generar el posicionamiento deseado."
+        ],
+        "aceleracion": [
+          "Validar con expertos y mercado objetivo si la marca ha perdido o ganado valor en el tiempo para poder realizar los ajustes pertinentes en el plan estratégico de marketing.",
+          "Tener una estrategia de seguimiento continuo para revisar la salud de la marca."
+        ]
+      }
+    },
+    {
+      "number": 8,
+      "id": "marketing-digital",
+      "name": "Marketing digital",
+      "shortName": "Marketing digital",
+      "description": [
+        "El marketing digital es la aplicación e implementación de las estrategias de comercialización llevadas a cabo en diversos medios digitales, donde la inmediatez, las nuevas redes que surgen día a día, comunidades y la posibilidad de mediciones y análisis de los resultados en tiempo real de cada una de las estrategias empleadas permite hacer un seguimiento más preciso de su retorno de inversión (ROI) en comparación con otros canales tradicionales de marketing.",
+        "La tendencia global actual en marketing online es combinar diferentes técnicas como marketing de contenidos, marketing en redes sociales, marketing de influencers, publicidad programática, email marketing, SEO, SEM, y otras."
+      ],
+      "items": [
+        {
+          "id": "8.1",
+          "text": "Tiene establecido, documentado e implementado un plan marketing digital que contemple la utilización de redes sociales y otras aplicaciones (TIC´s) que proyecte la generación de rentabilidad y/o valor de la marca del emprendimiento"
+        },
+        {
+          "id": "8.2",
+          "text": "Identifica y tiene documentadas las audiencias a las cuales se deben dirigirir las estrategias del plan de marketing digital"
+        },
+        {
+          "id": "8.3",
+          "text": "Conoce e implementa contenido adecuado y relevante para las audiencias de interés del emprendimiento"
+        },
+        {
+          "id": "8.4",
+          "text": "Conoce cuales son los horarios en los que más visibilidad tienen las publicaciones y en torno a ello plantea la programación de los contenidos"
+        },
+        {
+          "id": "8.5",
+          "text": "Tiene definido, documentadas y hace seguimiento a las métricas que determinan el éxito de las estrategias del plan de marketing digital"
+        },
+        {
+          "id": "8.6",
+          "text": "Tiene un presupuesto establecido para poder ejecutar las estrategias del plan de marketing digital"
+        }
+      ],
+      "plan": {
+        "preincubacion": [
+          "Tener entrenamientos presenciales y/o virtuales para conocer sobre las nuevas estrategias y tendencias de comercialización y mercadeo llevadas a cabo en diversos medios digitales.",
+          "Investigar buenas prácticas de marketing digital y documentar el plan marketing digital que contemple las estrategias adecuadas de acuerdo a las audiencias definidas en cada una de las redes sociales y otras aplicaciones (TIC´s) que proyecte la generación de rentabilidad y/o valor de la marca del emprendimiento"
+        ],
+        "incubacion": [
+          "Revisar las métricas definidas para cada una de las estrategias digitales del emprendimiento para poder establecer la efectividad y hacer seguimiento a la inversión en estas estrategias con el fin de tomar decisiones estratégicas en el momento adecuado."
+        ],
+        "aceleracion": [
+          "Hacer seguimiento al equipo o persona encargada de liderar la estrategia digital con el fin de poder definir que cambios se deben hacer de acuerdo con las tendencias y ajustes de los algoritmos de las redes sociales y canales digitales definidos por el emprendimiento.",
+          "Formar al equipo para que adquiera nuevos conocimientos en torno a los cambios y tendencias de las nuevas tecnologias que se deben utilizar para potenciar el plan de marketing digital"
+        ]
+      }
+    },
+    {
+      "number": 9,
+      "id": "plan-comercial-ventas",
+      "name": "Plan estratégico comercial y ventas",
+      "shortName": "Comercial y ventas",
+      "description": [
+        "El plan estratégico comercial y ventas es el conjunto de estrategias y herramientas que permiten direccionar los esfuerzos comerciales para alcanzar los objetivos de ventas, fijar responsables y establecer fechas de cumplimiento de manera organizada para un periodo de tiempo determinado. El plan estrategico comercial y ventas permite que la empresa pueda optimizar sus recursos de la manera más eficiente, conocer al máximo el producto o servicio ofrecido, el mercado, las tendencias, el cliente o las nuevas tecnologías.",
+        "Para que la estrategia de ventas sea exitosa hay que probar y medir todo lo estudiado. Especificar la fuerza de ventas, quienes deben estar capacitados para trasladar al comprador las virtudes del producto y de la empresa. Elaborar las previsiones anuales de ventas. Fijar el presupuesto de ventas. Efectuar un seguimiento y control. Se recomienda, siempre realizar un seguimiento del plan para poder corregirlo en caso de que sea necesario y conseguir los ratios de eficiencia esperados."
+      ],
+      "items": [
+        {
+          "id": "9.1",
+          "text": "Tiene definida, documentada e implementada el plan estratégico comercial y de ventas del emprendimiento"
+        },
+        {
+          "id": "9.2",
+          "text": "Cuenta con una base de datos en la cual tiene información relevante de sus clientes potenciales."
+        },
+        {
+          "id": "9.3",
+          "text": "Tiene una herramienta tecnológica implementada que le permite hacer seguimiento a sus clientes potenciales y en torno a esa información tomar decisiones comerciales para el emprendimiento"
+        },
+        {
+          "id": "9.4",
+          "text": "Tiene documentado e implementado un embudo comercial que le permita hacer trazabilidad de los clientes potenciales en las diferentes etapas del proceso comercial"
+        },
+        {
+          "id": "9.5",
+          "text": "Cuenta con politicas comerciales que contemplan precios de acuerdo al volumen de ventas y a los diferentes canales que utiliza para llegar a los clientes potenciales"
+        },
+        {
+          "id": "9.6",
+          "text": "Conoce y tiene documentados los porcentajes de participación en el mercado de los productos o servicios similares o equivalentes a los del emprendimiento"
+        },
+        {
+          "id": "9.7",
+          "text": "Ha evaluado y actualizado la calidad y confiablidad de la información que posee sobre los clientes potenciales para el portafolio de productos y servicios del emprendimiento"
+        },
+        {
+          "id": "9.8",
+          "text": "Conoce y tiene documentadas las politicas y estrategias comerciales de sus competidores o referentes en el mercado"
+        },
+        {
+          "id": "9.9",
+          "text": "Cuenta con un presupueto de ventas anual que tenga en cuenta las estacionalidades de cada producto o servicio del emprendimiento"
+        },
+        {
+          "id": "9.10",
+          "text": "Conoce y tiene los recursos necesarios para poder realizar las visitas comerciales con potenciales clientes ( Videos, brochure, material POP, etc)"
+        },
+        {
+          "id": "9.11",
+          "text": "Cuenta con las estrategias necesarias para activar los procesos en los diferentes canales de distribución"
+        },
+        {
+          "id": "9.12",
+          "text": "Conoce y tiene documentados los tiempos promedios de cada cierre de ventas"
+        },
+        {
+          "id": "9.13",
+          "text": "Tiene diseñado y documentado el pitch comercial para los diferentes buyer persona"
+        }
+      ],
+      "plan": {
+        "preincubacion": [
+          "Conocer cuales son las herramientas y buenas prácticas comerciales en el sector en el que se encuentra el emprendimiento.",
+          "Definir y documentar el plan estratégico de comercialización el cual contempla las politicas, estrategias y responsables con el fin de cumplir los objetivos comerciales del emprendimiento que van acordes a las proyecciones de ventas definidas por el modelo financiero"
+        ],
+        "incubacion": [
+          "Revisar el comportamiento del proceso comercial con base en los indicadores de medición definidos, para poder en caso de ser necesario realizar ajustes a las estrategias y hacer cierres de ventas más efectivos.",
+          "Validar con expertos el plan estratégico comercial para que contemple todas las estrategias necesarias para la activación de canales y clientes potenciales definidos para el emprendimiento."
+        ],
+        "aceleracion": [
+          "Hacer seguimiento al equipo comercial con base en el embudo definido para definir la efectividad del proceso de ventas y con base en ello hacer ajustes en las politicas de incentivos al equipo con el fin de motivar y promover un espiritu colaborativo que lleve al cumplimiento de las ventas.",
+          "Hacer revisión y ajuste al plan de ventas para que este acorde con las tendencias y crecimiento del mercado objetivo, y aumento de la participación de la empresa en su participación en el mercado donde opera."
+        ]
+      }
+    },
+    {
+      "number": 10,
+      "id": "procesos",
+      "name": "Procesos",
+      "shortName": "Procesos",
+      "description": [
+        "Una organización funciona como un sistema, o mejor dicho, un conjunto de procesos interrelacionados que interactúan para alcanzar sus objetivos comunes. Estos procesos son realizados continuamente por las personas que conforman su equipo de trabajo. Los bienes o servicios provenientes de un proceso de negocios son la entrada a otro o a otros procesos hasta su llegada al consumidor final. La definición de los procesos empresariales debe predecir quién va a realizar cada actividad, las herramientas utilizadas, las instrucciones específicas para su aplicación y cuál es el resultado esperado de esta actividad. Un proceso empresarial es un trabajo continuo y repetitivo, una serie de pasos secuenciales adoptados por una organización para producir el resultado deseado. Los procesos empresariales, cuando están bien pensados y documentados, generan una excelente gestión del conocimiento del desarrollo empresarial, pueden reducir el costo de las operaciones, haciendo un mejor uso de los recursos y previniendo acciones adicionales superfluas o innecesarias. También son fundamentales para aumentar la productividad y la calidad de los servicios dejando a los clientes más satisfechos y por lo tanto, aumentando las ventas."
+      ],
+      "items": [
+        {
+          "id": "10.1",
+          "text": "Tiene claramente definidos y documentados los procesos core del emprendimiento"
+        },
+        {
+          "id": "10.2",
+          "text": "Tiene claramente definidos y documentados el mapa o flujo de procesos de las áreas mas relevantes del emprendimiento."
+        },
+        {
+          "id": "10.3",
+          "text": "Conoce y cuenta con los equipos y herramientas necesarias para la realización de cada producto o sevicio y estos han sido diseñados y validados para lograr el costo más bajo de producción"
+        },
+        {
+          "id": "10.4",
+          "text": "Conoce y cuenta con los recursos (tecnológicos, humanos, financieros, fisicos,etc) requeridos para realizar cada uno de los productos o servicios."
+        },
+        {
+          "id": "10.5",
+          "text": "Conoce, documento y hace seguimiento a los tiempos promedios de trabajo requeridos para la realización de cada producto o servicio."
+        },
+        {
+          "id": "10.6",
+          "text": "Reconoce y tiene documentadas las actividades que requieren subcontratación de recursos de otras empresas o aliados estratégicos."
+        },
+        {
+          "id": "10.7",
+          "text": "Se tienen claros y documentados los medios de control en los procesos para determinar el grado de efectividad"
+        }
+      ],
+      "plan": {
+        "preincubacion": [
+          "Entrenamiento virtual y presencial en procesos.",
+          "Definir y documentar los procesos de la cadena de valor del emprendimiento y el desarrollo de sus productos y servicios."
+        ],
+        "incubacion": [
+          "Validar con expertos y grupos de interés la modelación y documentación de procesos del emprendimiento, con el objetivo de conocer si estos contribuyen al desarrollo empresarial, la eficiencia organizacional y la buena gestión de conocimiento de la operación de la empresa."
+        ],
+        "aceleracion": [
+          "Generar estrategias relacionadas con prácticas de gestión de conocimiento, ágilidad organizacional y gestión de la calidad donde el emprendimiento se beneficie de la optimización de proesos, recursos y crecimiento gracias al aprendizaje continuo de buenas prácticas y su estandarización."
+        ]
+      }
+    },
+    {
+      "number": 11,
+      "id": "logistica",
+      "name": "Logística de servicios y productos",
+      "shortName": "Logística",
+      "description": [
+        "Definimos la logística como una actividad empresarial cuya objetivo principal es la planificación y gestión de todas las operaciones que están directamente relacionadas con el flujo de materias primas, productos semielaborados y productos terminados, desde su origen hasta el consumidor final.",
+        "La logística y sus actividades desempeñan un papel fundamental en la gestión de las actividades de almacenaje y transporte, ya que estos sirven de enlace entre los centros productivos y los mercados que están separados por el tiempo y la distancia."
+      ],
+      "items": [
+        {
+          "id": "11.1",
+          "text": "Realiza la planeación de las compras de todos los materiales y materias primas requeridas para la ejecución de las actividades de la cadena de valor de su emprendimiento de acuerdo al volumen de ventas y teniendo en cuenta ofertas competitivas."
+        },
+        {
+          "id": "11.2",
+          "text": "La localización de la empresa se halla determinada por estudios de materiales, localización de abastecimientos, de personal y de mercadeo."
+        },
+        {
+          "id": "11.3",
+          "text": "Tienen diseñado y documentado un programa de almacenamiento y gestión de inventarios acorde a las necesidades de producción del emprendimiento. ( De ser una empresa de producción)\nTienen diseñado y documentados el modelo de servicio para las diferentes lineas del emprendimiento teniendo claridad de los momentos de verdad y/o journey map. ( De ser una empresa de servicios)"
+        },
+        {
+          "id": "11.4",
+          "text": "Conoce y tiene documentado los proveedores que interactuan con los diferentes procesos del emprendimiento"
+        },
+        {
+          "id": "11.5",
+          "text": "Conoce cuál es o será su grado de dependencia con respecto a sus proveedores y de acuerdo a ello ha generado un plan de diversificación de proveedores para mitigar el grado de dependencia"
+        },
+        {
+          "id": "11.6",
+          "text": "Conoce y aplica un modelo competitivo de entrega de sus servicios o productos con base en su estructura de costos y estrategia de venta"
+        }
+      ],
+      "plan": {
+        "preincubacion": [
+          "Conexión con emprendimientos del sector o sementajes en procesos logisticos para transferencia de conocimiento y buenas prácticas logisticas.",
+          "Diseñar y mapear soluciones logisticas para su emprendimiento con base en la cadena de valor del desarrollo de productos o servicios del emprendimiento."
+        ],
+        "incubacion": [
+          "Validar con expertos y grupos de interés del emprendimiento en la definición de los procesos logisticos del emprendimiento, con el objetivo de conocer que si tienen coherencia con la demanda y oferta de mercado del emprendimiento y la fase de desarrollo de su portafolio de productos y servicios."
+        ],
+        "aceleracion": [
+          "Estandarizar y/o tercerizar los procesos logisticos del emprendimiento con base en el modelo de negocio y proyección financiera del emprendimiento, dando respuesta a la operación y sostenibilidad del emprendimiento."
+        ]
+      }
+    },
+    {
+      "number": 12,
+      "id": "gestion-humana",
+      "name": "Gestión humana",
+      "shortName": "Gestión humana",
+      "description": [
+        "La gestión del talento humano, o llamado Recursos Humanos, es la gestión y administración del capital humano de una organización con el fin de incrementar la productividad. Con lo cual desde esta dimensión se diseña, documenta e implementa las estrategias y tácticas relacionadas con los procesos de selección, contratación, formación y desarrollo de las personas que integran el emprendimiento, además como la claridad de sus funciones y metricas de desempeño.",
+        "La Gestión humana se dedica a todo lo asociado con la gestión del personal, siendo sus principales tareas: Proceso de selección y contratación de los colaboradores, seguimiento y formación, crear unos canales de comunicación eficientes entre los miembros de la organización, mantener y fomentar un adecuado clima de trabajo, motivar a los empleados a través de estrategias de incentivos y beneficios, y gestión de la gestión de las nóminas ligadas al proceso contractual del personal."
+      ],
+      "items": [
+        {
+          "id": "12.1",
+          "text": "Tiene definida claramente sus áreas funcionales y su estructura funcional."
+        },
+        {
+          "id": "12.2",
+          "text": "Tiene claramente definido el proceso de selección de personal."
+        },
+        {
+          "id": "12.3",
+          "text": "Ha realizado un análisis de los cargos requeridos para su adecuado funcionamiento."
+        },
+        {
+          "id": "12.4",
+          "text": "Tiene una política de recursos humanos y manuales de funciones para cada cargo."
+        },
+        {
+          "id": "12.5",
+          "text": "Tiene claridad sobre los aspectos relacionados con la salud y seguridad de sus empleados."
+        },
+        {
+          "id": "12.6",
+          "text": "Tiene definido los perfiles y funciones del equipo humano necesario para ejecutar las actividades del emprendimiento"
+        },
+        {
+          "id": "12.7",
+          "text": "Tiene establecido un plan de fidelización y motivación de su equipo humano"
+        },
+        {
+          "id": "12.8",
+          "text": "Tiene establecido un plan de capacitaciones acorde con las actividades que debe ejecutar su equipo de trabajo"
+        },
+        {
+          "id": "12.9",
+          "text": "Tiene definido el modelo contractual con el equipo humano y conoce los riesgos legales que impactan a su emprendimiento"
+        },
+        {
+          "id": "12.10",
+          "text": "La empresa tiene los medios, dispositivos y medidas de protección o de prevencion para todos sus trabajadores ante los riesgos inherentes a su actividad."
+        },
+        {
+          "id": "12.11",
+          "text": "Tiene establecido el salario de sus empleados de acuerdo a la normativa legal y el perfil de cargo requerido"
+        },
+        {
+          "id": "12.12",
+          "text": "Tiene establecido metodos de evaluación, indicadores de desempeño y herramientas de retroalimentación para su equipo de trabajo"
+        }
+      ],
+      "plan": {
+        "preincubacion": [
+          "Participar de entrenamientos y/o charlas relacionadas con gestión del talento humano.",
+          "Investigar sobre buenas prácticas relacionadas con la gestión humana: Contratación, selección, desarrollo, formación, cultura organizacional, incentivos, entre otros; con el objetivo de reconocer oportunidade en su modelo de negocio e iniciar una formulación de modelo de gestión humana del emprendimiento."
+        ],
+        "incubacion": [
+          "Participar de entrenamientos y/o charlas relacionadas con gestión del talento humano.",
+          "Validar con experto sobre las estrategias y tácticas que el emprendimiento cuenta de forma documentada sobre las áreas de gestión humana.",
+          "Prototipar y validar de forma ágil estrategias con el equipo emprendedor y/o primeros colaboradores con los que el emprendimiento cuente, las estrategias de gestión humana diseñadas."
+        ],
+        "aceleracion": [
+          "Participar de entrenamientos y/o charlas relacionadas con gestión del talento humano, donde el emprendimiento pueda conocer mejores prácticas en gestión humana, así como reconocer sus oportunidades de mejora, frente al crecimiento en estructura de sus diferentes unidades operativas y funcionales.",
+          "Desarrollar un equipo o persona encargada de garantizar el seguimiento y la mejora continua de los procesos de gestión humana."
+        ]
+      }
+    },
+    {
+      "number": 13,
+      "id": "legales-tributarios",
+      "name": "Aspectos legales y tributarios",
+      "shortName": "Legal y tributario",
+      "description": [
+        "Comprende los atributos legales del desarrollo empresarial, desde la formalización de la empresa y el registro de la marca; así como los elementos que conlleva la constitución formal de la empresa en los relacionado con la tributación de la empresa ante las autoridades competentes en el territorio donde opera y comercializa el emprendimiento."
+      ],
+      "items": [
+        {
+          "id": "13.1",
+          "text": "Conoce las obligaciones legales exigidas por el Estado y entes reguladores, asi como los trámites (CCB, DIAN, BOMBEROS, CCF, FP, entre otros) que debe realizar en cada caso."
+        },
+        {
+          "id": "13.2",
+          "text": "Conoce la clasificación Industrial Internacional Uniforme - CIIU (Sección, División, Grupo y Clase) en que se ubica."
+        },
+        {
+          "id": "13.3",
+          "text": "Conoce que clase de registros y licencias relacionadas con el medio ambiente, requiere para su adecuado funcionamiento."
+        },
+        {
+          "id": "13.4",
+          "text": "Para proteger la empresa, tiene registrada la marca o marcas que se utilizan ante las autoridades competentes (CCB, Superintendencia)."
+        },
+        {
+          "id": "13.5",
+          "text": "Conoce si su actividad está sometida a unas normas particulares de seguridad o reglamentación especifica fijadas por la Ley."
+        },
+        {
+          "id": "13.6",
+          "text": "Conoce si su actividad, contiene un riesgo que atente contra la seguridad de las personas, los bienes, la salud o la calidad del medio ambiente."
+        },
+        {
+          "id": "13.7",
+          "text": "Conoce la normativa tributaria y los entes reguladores que impactan a su emprendimiento"
+        },
+        {
+          "id": "13.8",
+          "text": "Cuenta con una asesoria tributaria para poder realizar los pagos y declaraciones pertinentes a su emprendimiento"
+        }
+      ],
+      "plan": {
+        "preincubacion": [
+          "Participar de entrenamientos y/o charlas relacionadas con aspectos legales y/o tributarios ofrecidos por las entidades relacionadas con dichos temas.",
+          "Contar con la asesoría de un experto para conocer los actores, momentos, necesidades y obligaciones en materia legal y tributaria, con el objetivo de generar un plan de acción en relación a la formalización y la tributación de la empresa."
+        ],
+        "incubacion": [
+          "Participar de entrenamientos y/o charlas relacionadas con aspectos legales y/o tributarios ofrecidos por las entidades relacionadas con dichos temas.",
+          "Contar con la asesoría de un experto para conocer los actores, momentos, necesidades y obligaciones en materia legal y tributaria, con el objetivo de validar el plan de acción en relación a la formalización y la tributación de la empresa."
+        ],
+        "aceleracion": [
+          "Mantener actualizada la información y documentación relacionada con materia legal y tributaria del emprendimiento.",
+          "Contar con la asesoria tercerizada en temas tributarios y afianzamiento de los aspectos legales en alianza con servicios, en dicha materia, que ofrecen algunos de los actores del ecosistema de emprendimiento."
+        ]
+      }
+    },
+    {
+      "number": 14,
+      "id": "planeacion-estrategica",
+      "name": "Planeación estratégica",
+      "shortName": "Planeación estratégica",
+      "description": [
+        "La Planeación Estratégica es una herramienta de gestión que permite establecer el quehacer y el camino que deben recorrer las organizaciones para alcanzar las metas previstas, teniendo en cuenta los cambios y demandas que impone su entorno. En este sentido, es una herramienta fundamental para la toma de decisiones al interior de cualquier organización.",
+        "Así, la Planeación Estratégica es un ejercicio de formulación y establecimiento de objetivos y, especialmente, de los planes de acción que conducirán a alcanzar estos objetivos."
+      ],
+      "items": [
+        {
+          "id": "14.1",
+          "text": "Ha definido una visión, misión, objetivos y metas definidas y escritas con base en los factores económicos, sociales, ambientales y politicos."
+        },
+        {
+          "id": "14.2",
+          "text": "En su planeación estrategica tiene contemplado incluir politicas y/o programas asociados a responsabilidad social y sostenibilidad."
+        },
+        {
+          "id": "14.3",
+          "text": "Conoce y ha aplicado los principios y guias para el diseño, implementación y control de la gestión de riesgos asociados a su operación."
+        },
+        {
+          "id": "14.4",
+          "text": "El enfoque de negocio persigue crear valor para todos los grupos de interes del emprendimiento (Clientes, accionistas, empleados, proveedores, etc)."
+        },
+        {
+          "id": "14.5",
+          "text": "Hace seguimiento periódico a su plan estratégico e incluye mejoras de acuerdo a cambios relevantes en el emprendimiento"
+        },
+        {
+          "id": "14.6",
+          "text": "Cuenta con el plan de negocios documentado que le permita tomar decisiones de manera estratégica y teniendo en cuenta todas las áreas del emprendimiento que le permita presentar acceder a fuentes de financiación"
+        }
+      ],
+      "plan": {
+        "preincubacion": [
+          "Definir y documentar la visión, misión, objetivos y metas definidas del emprendimiento con base en el análisis macroentorno en el que se encuentra el emprendimiento.",
+          "Documentar el plan de negocios en concordancia con las anteriores dimensiones que le permita poder aplicar a convocatorias de financiación para el emprendimiento"
+        ],
+        "incubacion": [
+          "Validar con el equipo y grupos de interés del emprendimiento, si la planeación estratégica definida y su plan de negocios se acorde con lo modelo de negocio y desarrollo sostenible del emprendimiento",
+          "Generar una iteración con el equipo para revisar los intereses y alinear los esfuerzos de todos a un mismo objetivo.",
+          "Implantar un modelo de gestión ágil de proyectos, donde el equipo emprendedor entre una dinámica de seguimiento continuo de los objetivos y las tácticas de su plan estratégico."
+        ],
+        "aceleracion": [
+          "Revisar y replantear la misión, visión del emprendimiento con el fin de garantizar la evolución del emprendimiento en concordancia con el modelo de negocio y los objetivos que se quieran logran a largo plazo.",
+          "Hacer seguimiento periódico a su plan estratégico e incluir mejoras de acuerdo a cambios relevantes tanto externos como internos que afecten el emprendimiento.",
+          "Implantar un modelo de gestión ágil de proyectos, donde el equipo emprendedor entre una dinámica de seguimiento continuo de los objetivos y las tácticas de su plan estratégico, y responder así al dinamismo del ecosistema de emprendimiento e innovación."
+        ]
+      }
+    },
+    {
+      "number": 15,
+      "id": "innovacion",
+      "name": "Innovación",
+      "shortName": "Innovación",
+      "description": [
+        "La innovación en los emprendimientos, es el resultado de utilizar el conocimiento, y generarlo si es necesario, para crear productos, servicios o procesos, que son nuevos para la empresa, o mejorar los ya existentes, consiguiendo con ello tener éxito en el mercado.",
+        "La innovación juega un papel muy importante dentro del desarrollo de una empresa. Innovar se refiere a crear nuevas ideas, a crear soluciones, a generar cambios que después arrojen resultados positivos y consoliden el éxito. La innovación en las empresas es sumamente importante si estas quieren seguir avanzando, y esto implica no sólo adaptarse a las nuevas tendencias sino también participar en el movimiento de cambio del mundo.",
+        "En la generación de innovación en el ámbito empresarial, desde el CEIS orientamos a generación de estrategias de innovación social, innovación ambiental y/o innovación tecnologica de acuerdo al campo de acción y aplicación del emprendimiento."
+      ],
+      "items": [
+        {
+          "id": "15.1",
+          "text": "Conoce y aplica prácticas para la generación de soluciones y mejoras en su modelo de negocio que potencien la innovación del emprendimiento, desde el enfoque estrategico de ser competitivo en el mercado por su diferenciación y alto nivel de propuesta de valor."
+        },
+        {
+          "id": "15.2",
+          "text": "Ha implementado estrategias y prácticas de innovación social con el objetivo de generar nuevas ideas (productos, servicios y modelos) que simultáneamente satisface necesidades sociales y crean nuevas relaciones de colaboración que impactan comunidades vulnerables."
+        },
+        {
+          "id": "15.3",
+          "text": "Conoce y ha generado prácticas relacionadas con la innovación ambiental y sustentable, con el objetivo de llevar a cabo acciones que aseguran: mitigar el impacto ambiental negativo, se ajusten a la normativa ambiental y que a mediano y largo plazo sean ambientalmente sustentables."
+        },
+        {
+          "id": "15.4",
+          "text": "Reconoce y aplica innovación tecnológica en su emprendimiento para potenciar la competitividad del mismo, a través de nuevos productos y servicios, nuevos procesos, nuevas fuentes de abastecimiento y cambios en la organización industrial, de manera continúa, y orientados al cliente, consumidor o usuario."
+        },
+        {
+          "id": "15.5",
+          "text": "Se encuentra en la capacidad de dominar temas relacionados con innovación en el sector y mercado donde opera."
+        },
+        {
+          "id": "15.6",
+          "text": "Reconoce y se relaciona con los actores del ecosistema de innovación, para implementar acciones, sinergias de trabajo colaborativo para potenciar la innovación de su emprendimiento."
+        }
+      ],
+      "plan": {
+        "preincubacion": [
+          "Realizar entrenamientos virtuales y/o presenciales en relación a innovación ofrecidos por diferentes actores del ecosistema de emprendimiento.",
+          "Implementar herramientas relacionadas con innovación en la generación de nuevas ideas, soluciones, procesos y productos y/o servicios desarrollados por el emprendimiento."
+        ],
+        "incubacion": [
+          "Documentar y validar la estrategia de innovación del emprendimiento con un experto y/o actores relevantes del ecosistema de emprendimiento e innovación.",
+          "El proceso de validación debe llevar al equipo emprendedor a tomar decisiones sobre la innovación que desean desarrollar, con ello podrán generar un plan de acción y escalamiento de su propuesta."
+        ],
+        "aceleracion": [
+          "Generar mayor acercamiento con actores del ecosistema de innovación para afianzar alianzas de desarrollo innovador, así implementar mejoras en la propuesta de innovación en la que se encuentre enfocado el equipo emprendedor."
+        ]
+      }
+    }
+  ],
+  "sources": {
+    "authorship": "El presente diagnostico, las áreas de desarrollo empresarial e innovación, así como plan de acción para potenciar su emprendimiento son de elaboración propia por el CEIS - Centro de Emprendimiento e Innovación Sabana, basado en la investigación de diferentes herramientas de diagnóstico empresarial, investigaciones y herramientas para la construcción y desarrollo de modelos de negocio, las cuales son citadas a continuación:",
+    "version": "Versión Junio 2019",
+    "references": [
+      "Preguntas para formulación de Modelo de Negocio - Business Model Canvas - www.strategyzer.com/canvas/business-model-canvas",
+      "Ries, Eric (2011). The Lean Startup: How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses. Crown Publishing.",
+      "Pallares,V.Z.; Romero, B.D. & Herrera, H.M. (2005). Hacer Empresa: UN RETO, (4a. Edición). Bogotá, D.C.: Fondo Editorial Nueva Empresa."
+    ]
+  }
+}

@@ -91,9 +91,20 @@ export interface Faculty {
   programs: Program[];
 }
 
+export interface LandingTool {
+  eyebrow: string;
+  title: string;
+  description: string;
+  bullets: string[];
+  cta: string;
+  /** Ruta de la herramienta dentro de la aplicación (p. ej. "/diagnostico"). */
+  href: string;
+}
+
 export interface LandingContent {
   hero: { eyebrow: string; title: string; lead: string; primaryCta: string; secondaryCta: string };
-  tool: { eyebrow: string; title: string; description: string; bullets: string[]; cta: string };
+  /** Una tarjeta por herramienta; hoy son dos (perfil emprendedor y diagnóstico de emprendimiento). */
+  tools: LandingTool[];
   steps: { title: string; text: string }[];
   privacy: { title: string; text: string };
   footer: { copyright: string; policyLabel: string };

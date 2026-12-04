@@ -64,6 +64,28 @@ describe('SiteHeader', () => {
     expect(await axe(container)).toHaveNoViolations();
   });
 
+  it('la barra lateral incluye el botón del Diagnóstico de emprendimiento y navega al módulo', async () => {
+    const { user } = await renderApp('/');
+    await user.click(screen.getByRole('button', { name: 'Menú' }));
+    const sidebar = screen.getByRole('complementary', { name: 'Menú lateral' });
+    // El botón del primer módulo sigue donde estaba y el nuevo va a continuación.
+    expect(within(sidebar).getByRole('link', { name: 'Test Diagnóstico' })).toHaveAttribute('href', '/diagnostico');
+    const link = within(sidebar).getByRole('link', { name: 'Diagnóstico de emprendimiento' });
+    expect(link).toHaveAttribute('href', '/emprendimiento');
+
+    await user.click(link);
+    expect(await screen.findByRole('heading', { level: 1, name: 'Diagnóstico de emprendimiento' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Menú' })).toHaveAttribute('aria-expanded', 'false');
+  });
+
+  it('también se ve sin sesión (lleva al ingreso al abrirlo)', async () => {
+    const { user } = await renderApp('/', { signedInAs: null });
+    await user.click(screen.getByRole('button', { name: 'Menú' }));
+    const sidebar = screen.getByRole('complementary', { name: 'Menú lateral' });
+    await user.click(within(sidebar).getByRole('link', { name: 'Diagnóstico de emprendimiento' }));
+    expect(await screen.findByRole('heading', { name: 'Ingresa a tu cuenta' })).toBeInTheDocument();
+  });
+
   it('cierra la barra lateral al presionar Escape', async () => {
     const { user } = await renderApp('/');
     const menuButton = screen.getByRole('button', { name: 'Menú' });

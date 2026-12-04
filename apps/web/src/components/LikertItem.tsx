@@ -1,7 +1,8 @@
 import type { Item } from '@emprendedor/core';
 
 interface Props {
-  item: Item;
+  /** Solo se usan el id y el texto: sirve para las afirmaciones de cualquier diagnóstico. */
+  item: Pick<Item, 'id' | 'text'>;
   labels: readonly string[];
   value: number | undefined;
   onChange: (value: number) => void;
@@ -16,7 +17,7 @@ export function LikertItem({ item, labels, value, onChange, showError }: Props) 
       aria-describedby={showError ? errorId : undefined}
       className={`rounded-lg border p-4 ${showError ? 'border-error' : 'border-line'}`}
     >
-      <legend className="px-1 text-base font-semibold text-ink">{item.text}</legend>
+      <legend className="px-1 text-base font-semibold whitespace-pre-line text-ink">{item.text}</legend>
       <div className="mt-2 grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-4">
         {labels.map((label, i) => {
           const n = i + 1;

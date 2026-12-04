@@ -47,7 +47,18 @@ export const facultiesSchema = z
 
 export const landingSchema = z.object({
   hero: z.object({ eyebrow: text, title: text, lead: text, primaryCta: text, secondaryCta: text }),
-  tool: z.object({ eyebrow: text, title: text, description: text, bullets: z.array(text).length(4), cta: text }),
+  tools: z
+    .array(
+      z.object({
+        eyebrow: text,
+        title: text,
+        description: text,
+        bullets: z.array(text).length(4),
+        cta: text,
+        href: z.string().regex(/^\//, 'La ruta debe empezar por "/".'),
+      }),
+    )
+    .length(2),
   steps: z.array(z.object({ title: text, text })).length(3),
   privacy: z.object({ title: text, text }),
   footer: z.object({ copyright: text, policyLabel: text }),

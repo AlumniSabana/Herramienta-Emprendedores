@@ -1,23 +1,39 @@
 {
   "hero": {
     "eyebrow": "CENTRO DE DESARROLLO PROFESIONAL · ALUMNI",
-    "title": "Conoce tu carácter emprendedor.",
-    "lead": "Un diagnóstico de 45 afirmaciones que te muestra, en un radar, qué perfil emprendedor tienes más desarrollado y cuál puedes potenciar.",
+    "title": "Conoce tu carácter emprendedor y el nivel de tu emprendimiento.",
+    "lead": "Dos diagnósticos del Centro de Emprendimiento e Innovación Sabana: uno para saber qué perfil emprendedor tienes más desarrollado y otro para conocer en qué etapa está cada dimensión de tu emprendimiento.",
     "primaryCta": "Crear mi cuenta",
     "secondaryCta": "Ya tengo cuenta"
   },
-  "tool": {
-    "eyebrow": "DIAGNÓSTICO",
-    "title": "Diagnóstico de perfil emprendedor",
-    "description": "Responde 9 bloques de 5 afirmaciones y recibe tu mapa de cinco perfiles emprendedores: lo que ya tienes desarrollado, lo que puedes potenciar y consejos prácticos para tu plan de acción. Toma unos 10 minutos.",
-    "bullets": [
-      "Nueve bloques de cinco afirmaciones",
-      "Radar con tus cinco perfiles",
-      "Fortalezas, oportunidades de mejora y plan de acción",
-      "Tu resultado queda guardado en tu cuenta"
-    ],
-    "cta": "Hacer el diagnóstico"
-  },
+  "tools": [
+    {
+      "eyebrow": "PERFIL EMPRENDEDOR",
+      "title": "Diagnóstico de perfil emprendedor",
+      "description": "Responde 9 bloques de 5 afirmaciones y recibe tu mapa de cinco perfiles emprendedores: lo que ya tienes desarrollado, lo que puedes potenciar y consejos prácticos para tu plan de acción. Toma unos 10 minutos.",
+      "bullets": [
+        "Nueve bloques de cinco afirmaciones",
+        "Radar con tus cinco perfiles",
+        "Fortalezas, oportunidades de mejora y plan de acción",
+        "Tu resultado queda guardado en tu cuenta"
+      ],
+      "cta": "Hacer el diagnóstico",
+      "href": "/diagnostico"
+    },
+    {
+      "eyebrow": "EMPRENDIMIENTO",
+      "title": "Diagnóstico de emprendimiento",
+      "description": "Evalúa 15 dimensiones de desarrollo empresarial e innovación de tu emprendimiento, de modelo de negocio a innovación, con 124 afirmaciones. Descubre si cada dimensión está en preincubación, incubación o aceleración y recibe un plan de acción para cada una. Toma unos 25 minutos.",
+      "bullets": [
+        "15 dimensiones y 124 afirmaciones",
+        "Radar con el nivel de cada dimensión",
+        "Etapa de cada dimensión: preincubación, incubación o aceleración",
+        "Plan de acción sugerido por dimensión y etapa"
+      ],
+      "cta": "Evaluar mi emprendimiento",
+      "href": "/emprendimiento"
+    }
+  ],
   "steps": [
     {
       "title": "Crea tu cuenta",
@@ -25,16 +41,16 @@
     },
     {
       "title": "Responde a tu ritmo",
-      "text": "Contesta los 9 bloques del test; tus respuestas se conservan entre bloques y puedes volver atrás."
+      "text": "Elige un diagnóstico y contéstalo por bloques; tus respuestas se conservan entre bloques y puedes volver atrás."
     },
     {
       "title": "Conoce tu radar",
-      "text": "Mira tu perfil dominante, lo que ya tienes desarrollado y lo que puedes potenciar. Cuando quieras, rehaces el test."
+      "text": "Mira tus resultados, lo que ya tienes desarrollado y lo que puedes potenciar, con un plan de acción. Cuando quieras, rehaces el diagnóstico."
     }
   ],
   "privacy": {
     "title": "Tu información es tuya",
-    "text": "Guardamos tu cuenta (nombre, facultad, programa y correo), tus respuestas y tu resultado para que puedas verlo cuando vuelvas y rehacer el test. Solo tú puedes ver tus resultados: no se comparten con docentes, empleadores ni terceros, salvo obligación legal. Puedes consultar, corregir o pedir la eliminación de tus datos conforme a la Política de Tratamiento de Datos Personales de la Universidad."
+    "text": "Guardamos tu cuenta (nombre, facultad, programa y correo), tus respuestas y tus resultados para que puedas verlos cuando vuelvas y rehacer los diagnósticos. Solo tú puedes ver tus resultados: no se comparten con docentes, empleadores ni terceros, salvo obligación legal. Puedes consultar, corregir o pedir la eliminación de tus datos conforme a la Política de Tratamiento de Datos Personales de la Universidad."
   },
   "footer": {
     "copyright": "© 2026 Universidad de La Sabana · Centro de Desarrollo Profesional",

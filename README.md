@@ -5,6 +5,7 @@ Diagnóstico de perfil emprendedor para estudiantes y alumni de la Universidad d
 - Página principal pública que explica la herramienta, con **crear cuenta** (verificación del correo), **ingresar**, **recuperar contraseña** y **Mi cuenta** (cambiar la contraseña dentro de la aplicación).
 - Test de 9 bloques × 5 afirmaciones (1 a 4), radar de cinco perfiles y detalle de cada uno. Contenido y puntaje: Excel del CEIS, versión junio 2019.
 - **El resultado se guarda por usuario**: al volver a ingresar se ve el último resultado y se puede rehacer el test (el historial se conserva).
+- **Diagnóstico de emprendimiento** (segundo módulo, botón en el menú lateral y tarjeta en el inicio): 15 dimensiones de desarrollo empresarial e innovación, 124 afirmaciones de 1 a 4 (Desconocimiento → Experto), radar con el promedio de cada dimensión, etapa de cada una (preincubación, incubación o aceleración) y plan de acción sugerido por dimensión y etapa. Contenido y reglas: Excel del CEIS, versión junio 2019. También se guarda por usuario y se puede rehacer.
 
 Especificaciones, planes y tareas: [`specs/001-diagnostico-perfil-emprendedor/`](specs/001-diagnostico-perfil-emprendedor/) (test y resultados) y [`specs/002-landing-cuentas/`](specs/002-landing-cuentas/) (landing, cuentas y resultados por usuario).
 
@@ -14,9 +15,9 @@ Especificaciones, planes y tareas: [`specs/001-diagnostico-perfil-emprendedor/`]
 |---|---|
 | `packages/core` | Puntaje, validaciones (correo, registro, códigos), esquemas y el contenido en JSON (`content/`). Lo usan la web y la API. |
 | `apps/web` | Frontend React + Vite + TypeScript + Tailwind + React Router. |
-| `api/` | Vercel Function `POST /api/submissions` (lógica en `api/_lib/`). |
-| `supabase/` | Migración SQL de la tabla de resultados y verificación de RLS. |
-| `tools/` | `extract-content.py`: pasó el Excel a JSON (una sola vez). |
+| `api/` | Vercel Functions `POST /api/submissions` (perfil emprendedor) y `POST /api/venture-submissions` (diagnóstico de emprendimiento); lógica en `api/_lib/`. |
+| `supabase/` | Migraciones SQL de las tablas de resultados y verificación de RLS. |
+| `tools/` | `extract-content.py` y `extract-venture.py`: pasaron los Excel a JSON (una sola vez). |
 
 ## Requisitos y arranque
 
@@ -49,6 +50,7 @@ Las cuentas son las de **Herramientas CDP** (mismo proyecto de Supabase): correo
 Una sola vez por proyecto (prueba y luego producción), en el SQL Editor de Supabase:
 
 1. Ejecutar [`supabase/migrations/20261125_diagnosticos_emprendedor.sql`](supabase/migrations/20261125_diagnosticos_emprendedor.sql): crea `diagnosticos_emprendedor` con RLS (cada persona solo lee e inserta lo suyo).
+1b. Ejecutar [`supabase/migrations/20261202_diagnosticos_emprendimiento.sql`](supabase/migrations/20261202_diagnosticos_emprendimiento.sql): crea `diagnosticos_emprendimiento` (diagnóstico de emprendimiento) con la misma RLS. **Sin esta tabla el segundo módulo no guarda resultados** (se ve el resultado en pantalla con un aviso).
 2. Ejecutar [`supabase/verify-rls.sql`](supabase/verify-rls.sql) con dos cuentas de prueba (instrucciones en el archivo): imprime cinco avisos `OK`.
 3. **Correos (sin servidor SMTP propio):** se dejan las plantillas por defecto de Supabase, que traen un **enlace**. La aplicación admite enlace y código: si la plantilla del proyecto trae `{{ .Token }}` (como en producción de CDP), la persona puede escribir el código en la misma pantalla.
 4. En Authentication → URL Configuration: poner el **Site URL** y añadir en **Redirect URLs** `http://localhost:5173/**` y la dirección de producción. Sin esto, el enlace del correo no vuelve a la aplicación.
@@ -63,6 +65,7 @@ Una sola vez por proyecto (prueba y luego producción), en el SQL Editor de Supa
 | `/` landing, `/ingresar`, `/registro`, `/recuperar` | públicas |
 | `/restablecer` (destino del enlace de recuperación) | pública; con el enlace obliga a definir la contraseña nueva |
 | `/diagnostico` (último resultado, empezar o rehacer), `/test/:bloque`, `/resultado`, `/cuenta` (datos y cambio de contraseña) | con sesión; sin ella llevan a `/ingresar` y vuelven a lo pedido |
+| `/emprendimiento` (qué evalúa, último resultado, nombre del emprendimiento), `/emprendimiento/test/:dimension` (una dimensión por pantalla), `/emprendimiento/resultado` | con sesión, igual que el módulo anterior |
 
 ### Cómo funciona la recuperación de contraseña
 
